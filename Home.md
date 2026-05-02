@@ -1,1 +1,35 @@
-Welcome to the Maria-Cacau-Contagem wiki!
+# Documentação — Maria Cacau Contagem
+
+Aqui você encontra tudo que precisa para usar o app: desde a configuração inicial até o passo a passo de cada funcionalidade.
+
+Se tiver qualquer dúvida ou problema, as páginas abaixo cobrem os cenários mais comuns.
+
+<br/>
+
+----
+
+## Configurações iniciais
+
+Se é a **primeira vez** que vai usar o app no computador, comece por aqui. São duas etapas rápidas, feitas uma única vez:
+
+| Etapa | |
+|---|---|
+| **1.** [Configurando as credenciais](https://github.com/Gui25Reis/Maria-Cacau-Contagem/wiki/credentials-setup) | Autorizar o app a acessar o Google Sheets |
+| **2.** [Configurando a planilha](https://github.com/Gui25Reis/Maria-Cacau-Contagem/wiki/sheets-setup) | Indicar qual planilha o app vai usar |
+
+> [!IMPORTANT]
+> A etapa 1 precisa ser feita **antes** da etapa 2.
+
+<br/>
+
+----
+
+## Funcionalidades
+
+Documentação de cada área do app:
+
+| Funcionalidade | Sobre |
+|---|---|
+| [Resumo dos Produtos](https://github.com/Gui25Reis/Maria-Cacau-Contagem/wiki/feature‐products) | Contagem de itens por período, com gráfico e detalhamento por dia e por pedido |
+| [Resumo das Entregas](https://github.com/Gui25Reis/Maria-Cacau-Contagem/wiki/feature-deliveries) | Resumo diário dos tipos de entrega, com destaque para pendências de pagamento |
+| [Validação de CPF](https://github.com/Gui25Reis/Maria-Cacau-Contagem/wiki/feature-cpf) | Verificar se um CPF é válido |
