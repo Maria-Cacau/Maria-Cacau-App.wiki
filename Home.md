@@ -30,6 +30,6 @@ Documentação de cada área do app:
 
 | Funcionalidade | Sobre |
 |---|---|
-| [Resumo dos Produtos](https://github.com/Gui25Reis/Maria-Cacau-Contagem/wiki/feature‐products) | Contagem de itens por período, com gráfico e detalhamento por dia e por pedido |
+| [Resumo dos Produtos](../feature‐products) | Contagem de itens por período, com gráfico e detalhamento por dia e por pedido |
 | [Resumo das Entregas](https://github.com/Gui25Reis/Maria-Cacau-Contagem/wiki/feature-deliveries) | Resumo diário dos tipos de entrega, com destaque para pendências de pagamento |
 | [Validação de CPF](https://github.com/Gui25Reis/Maria-Cacau-Contagem/wiki/feature-cpf) | Verificar se um CPF é válido |
