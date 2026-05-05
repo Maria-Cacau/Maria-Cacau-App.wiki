@@ -69,4 +69,4 @@ Se necessário, é possível fazer a limpeza do cache.
 Caso tenha dado algum erro nessa etapa:
 - Feche o app, abre novamente e tente realizar uma nova consulta.
 
-Caso ainda não tenha funcionado, veja mais sobre o processo de [reportar um problema]().
+Caso ainda não tenha funcionado, veja mais sobre o processo de [reportar um problema](https://github.com/Gui25Reis/Maria-Cacau-Contagem/wiki/troubleshooting).
