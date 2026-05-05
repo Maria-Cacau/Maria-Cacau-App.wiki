@@ -48,4 +48,4 @@ Não importa se ele vem com as máscara (dígitos). Vai ser verificado apenas os
 
 ----
 ## Troubleshooting
-Caso ainda não tenha funcionado, veja mais sobre o processo de [reportar um problema]().
+Caso ainda não tenha funcionado, veja mais sobre o processo de [reportar um problema](https://github.com/Gui25Reis/Maria-Cacau-Contagem/wiki/troubleshooting).
