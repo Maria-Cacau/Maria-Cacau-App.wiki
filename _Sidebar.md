@@ -1,5 +1,6 @@
 # Maria Cacau Consultas
 * [Home](https://github.com/Gui25Reis/Maria-Cacau-Contagem/wiki)
+* [Reportar problemas](https://github.com/Gui25Reis/Maria-Cacau-Contagem/wiki/troubleshooting)
 
 ## Configurações Iniciais
 * [Configuração do certificados](https://github.com/Gui25Reis/Maria-Cacau-Contagem/wiki/credentials%E2%80%90setup)
