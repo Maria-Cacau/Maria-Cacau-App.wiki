@@ -58,4 +58,4 @@ Caso tenha dado algum erro nessa etapa:
 - Certifique de que foi selecionado o arquivo correto
 - O arquivo correto é do tipo `.json`
 
-Caso ainda não tenha funcionado, veja mais sobre o processo de [reportar um problema]().
+Caso ainda não tenha funcionado, veja mais sobre o processo de [reportar um problema](https://github.com/Gui25Reis/Maria-Cacau-Contagem/wiki/troubleshooting).
