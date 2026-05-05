@@ -71,4 +71,4 @@ Para saber se é necessário cadastrar uma planilha, vai mostrar uma mensagem co
 Caso tenha dado algum erro nessa etapa:
 - Certifique de que o link é realmente da planilha
 
-Caso ainda não tenha funcionado, veja mais sobre o processo de [reportar um problema]().
+Caso ainda não tenha funcionado, veja mais sobre o processo de [reportar um problema](https://github.com/Gui25Reis/Maria-Cacau-Contagem/wiki/troubleshooting).
