@@ -9,6 +9,7 @@
 - [Configurações iniciais](#configurações-iniciais)
 - [Funcionalidades](#funcionalidades)
 - [Demo](#demo)
+- [Reportar um problema](#reporte-de-problemas)
 
 
 <br/>
@@ -44,3 +45,9 @@ Documentação de cada área do app:
 <p align="center">
     <img width=97% src="https://github.com/Gui25Reis/Maria-Cacau-Contagem/blob/main/files/images/demo-v4.gif"/>
 </p>
+
+<br/>
+
+## Reporte de problemas
+> [!NOTE]
+> Caso encontre algum problema, veja o processo de [reportar um problema](https://github.com/Gui25Reis/Maria-Cacau-Contagem/wiki/troubleshooting).
