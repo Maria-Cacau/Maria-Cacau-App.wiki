@@ -1,53 +1,24 @@
-# Documentação — Maria Cacau Contagem
-<p align="center">
-    <img width=97% src="https://github.com/Gui25Reis/Maria-Cacau-Contagem/blob/main/files/images/cover.png"/>
-</p>
+# Para que serve esta wiki
 
-> Aqui você encontra tudo que precisa para usar o app: desde a configuração inicial até o passo a passo de cada funcionalidade.
-> Se tiver qualquer dúvida ou problema, as páginas abaixo cobrem os cenários mais comuns.
+Ela guarda as **imagens do site de ajuda do MC Consultas**, para o repositório do app não encher de
+arquivos. Não é a ajuda em si: quem usa o app deve abrir o site de ajuda.
 
-- [Configurações iniciais](#configurações-iniciais)
-- [Funcionalidades](#funcionalidades)
-- [Demo](#demo)
-- [Reportar um problema](#reporte-de-problemas)
-
-
-<br/>
-
-## Configurações iniciais
-
-Se é a **primeira vez** que vai usar o app no computador, comece por aqui. São duas etapas rápidas, feitas uma única vez:
-
-| Etapa | |
+| O quê | Onde fica |
 |---|---|
-| **1.** [Configurando as credenciais](https://github.com/Gui25Reis/Maria-Cacau-Contagem/wiki/credentials-setup) | Autorizar o app a acessar o Google Sheets |
-| **2.** [Configurando a planilha](https://github.com/Gui25Reis/Maria-Cacau-Contagem/wiki/sheets-setup) | Indicar qual planilha o app vai usar |
+| Prints das telas | Aqui, na pasta `images/` |
+| Textos das páginas e mensagens de erro | Pasta `docs/` do [repositório do app](https://github.com/Maria-Cacau/Maria-Cacau-App) |
+| Site pronto | Montado a partir dos dois; ainda não publicado |
 
-> [!WARNING]
-> A etapa 1 precisa ser feita **antes** da etapa 2.
+## Como uma imagem entra aqui
 
-<br/>
+1. O PR no app que precisa da imagem tem um número, por exemplo 123.
+2. A imagem vai na branch `pr-123` desta wiki, dentro de `images/`.
+3. No merge do PR, a branch entra sozinha na wiki e é apagada.
 
-## Funcionalidades
+**Não mudar nada direto na `master`:** o site publicado é montado a partir dela.
 
-Documentação de cada área do app:
+## Regras das imagens
 
-| Funcionalidade | Sobre |
-|---|---|
-| [Resumo dos Produtos](https://github.com/Gui25Reis/Maria-Cacau-Contagem/wiki/feature-products) | Contagem de itens por período, com gráfico e detalhamento por dia e por pedido |
-| [Resumo das Entregas](https://github.com/Gui25Reis/Maria-Cacau-Contagem/wiki/feature-deliveries) | Resumo diário dos tipos de entrega, com destaque para pendências de pagamento |
-| [Validação de CPF](https://github.com/Gui25Reis/Maria-Cacau-Contagem/wiki/feature-cpf) | Verificar se um CPF é válido |
-
-<br/>
-
-## Demo
-
-<p align="center">
-    <img width=97% src="https://github.com/Gui25Reis/Maria-Cacau-Contagem/blob/main/files/images/demo-v4.gif"/>
-</p>
-
-<br/>
-
-## Reporte de problemas
-> [!NOTE]
-> Caso encontre algum problema, veja o processo de [reportar um problema](https://github.com/Gui25Reis/Maria-Cacau-Contagem/wiki/troubleshooting).
+- Nome em inglês, com a tela, o número do passo e o que aparece: `products-2-query.png`.
+- Só dados fictícios. Nunca nome, telefone, e-mail ou endereço de cliente.
+- Imagem que nenhuma página usa deve ser apagada.
