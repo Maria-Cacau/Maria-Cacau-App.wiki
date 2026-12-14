@@ -20,19 +20,19 @@ paginas:
   produtos:
     titulo: Produtos
     resumo: Ver quanto de cada produto precisa sair no período, por dia ou por pedido
-    imagem: products-3-result.png
+    imagem: screen-products.png
   entregas:
     titulo: Entregas
     resumo: Ver as entregas de um dia e quem ainda não terminou de pagar
-    imagem: deliveries-3-result.png
+    imagem: screen-deliveries.png
   meta:
     titulo: Meta
     resumo: Enviar uma venda para a Meta, para ajudar nos anúncios
-    imagem: meta-3-check.png
+    imagem: screen-meta.png
   configuracoes:
     titulo: Configurações
     resumo: Cuidar das planilhas, do certificado e das atualizações
-    imagem: settings.png
+    imagem: screen-settings.png
   erros:
     titulo: Mensagens de erro
     resumo: O que cada aviso quer dizer e o que fazer

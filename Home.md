@@ -26,5 +26,6 @@ arquivos. Não é a ajuda em si: quem usa o app deve abrir o site de ajuda.
 ## Regras das imagens
 
 - Nome em inglês, com a tela, o número do passo e o que aparece: `products-2-query.png`.
+- Seta e quadrado vermelho só nos passo a passo. Na página inicial e em Novidades a imagem mostra a tela limpa: `screen-*.png`.
 - Só dados fictícios. Nunca nome, telefone, e-mail ou endereço de cliente.
 - Imagem que nenhuma página usa deve ser apagada.
