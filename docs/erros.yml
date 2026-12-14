@@ -11,7 +11,7 @@ grupos:
         mensagem: Sessão expirada. Reconecte as credenciais.
         fazer: "[Selecione o certificado](certificado.html) de novo. Se voltar a aparecer, peça um novo"
       - codigos: [DS18]
-        mensagem: Planilha e certificado não configurados.
+        mensagem: Planilha ou certificado não configurados.
         fazer: Faça a [primeira configuração](index.html#primeira-vez-no-computador)
 
   - nome: Planilha
