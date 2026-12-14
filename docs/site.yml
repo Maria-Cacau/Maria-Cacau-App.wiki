@@ -44,5 +44,4 @@ primeira_vez: [instalar, certificado, conectar]
 funcionalidades: [produtos, entregas, meta, configuracoes]
 
 # Páginas com link no site que ainda não foram escritas: a montagem avisa em vez de falhar.
-pendentes:
-  [novidades]
+pendentes: []
