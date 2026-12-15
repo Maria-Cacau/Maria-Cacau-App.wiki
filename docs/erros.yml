@@ -97,6 +97,9 @@ grupos:
         fazer: Clique em **Tentar de novo**. O app não instala um arquivo com problema
       - mensagem: Não foi possível instalar a atualização
         fazer: Clique em **Tentar de novo**. Se continuar, [instale à mão](instalar.html)
+      - codigos: [UPD001]
+        mensagem: A atualização não foi instalada
+        fazer: Feche o app e abra de novo para tentar atualizar outra vez. Se continuar, [instale à mão](instalar.html) e mande para o suporte o arquivo `update-install.log`, que fica na pasta de dados do app
 
   - nome: Outros
     erros:
