@@ -113,6 +113,9 @@ grupos:
 # Códigos que existem no app, mas nunca aparecem para quem usa.
 fora_da_tela:
   AUTH001: acontece só na abertura, que segue sem avisar
+  CP01: nenhuma tela consulta o CEP ainda
+  CP02: nenhuma tela consulta o CEP ainda
+  CP03: nenhuma tela consulta o CEP ainda
   DS01: nenhuma tela lê o certificado por esse caminho
   DS02: nenhuma tela grava o certificado por esse caminho
   DS03: o app confere o arquivo antes e mostra AUTH003
